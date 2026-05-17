@@ -20,7 +20,6 @@
                             │ -rw-r--r--  hardware.bin      Watching, Gaming, Reading               │
                             │                                                                       │
                             │ aikeen@github:~$ cat currently_doing.txt                              │
-                            │ > frontend dev [intern]                                               │
                             │ > building more projects                                              │
                             │ > designing manic emu skins                                           │
                             │                                                                       │
